@@ -1,0 +1,36 @@
+{
+  "board": "default",
+  "default": ["levin", "belloni", "petersen"],
+  "seats": [
+    {
+      "key": "levin",
+      "name": "Harvey Levin",
+      "short": "Levin",
+      "slug": "harvey-levin",
+      "pillar": "Breaking news and proof",
+      "question": "Is this story true, can we prove it, and should we run it first?",
+      "dimension": "Verification and speed",
+      "color": "#E4002B"
+    },
+    {
+      "key": "belloni",
+      "name": "Matthew Belloni",
+      "short": "Belloni",
+      "slug": "matthew-belloni",
+      "pillar": "Hollywood business and power",
+      "question": "Who holds the power in this story, and what deal is really being made?",
+      "dimension": "Power, money, and leverage",
+      "color": "#1F4E79"
+    },
+    {
+      "key": "petersen",
+      "name": "Anne Helen Petersen",
+      "short": "Petersen",
+      "slug": "anne-helen-petersen",
+      "pillar": "Celebrity culture criticism",
+      "question": "What story are we being sold about this celebrity, and who benefits from it?",
+      "dimension": "Narrative and cultural meaning",
+      "color": "#7A3E9D"
+    }
+  ]
+}
