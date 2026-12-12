@@ -1,17 +1,11 @@
 {
   "board": "default",
-  "default": ["levin", "belloni", "petersen"],
+  "default": [
+    "belloni",
+    "levin",
+    "petersen"
+  ],
   "seats": [
-    {
-      "key": "levin",
-      "name": "Harvey Levin",
-      "short": "Levin",
-      "slug": "harvey-levin",
-      "pillar": "Breaking news and proof",
-      "question": "Is this story true, can we prove it, and should we run it first?",
-      "dimension": "Verification and speed",
-      "color": "#E4002B"
-    },
     {
       "key": "belloni",
       "name": "Matthew Belloni",
@@ -21,6 +15,16 @@
       "question": "Who holds the power in this story, and what deal is really being made?",
       "dimension": "Power, money, and leverage",
       "color": "#1F4E79"
+    },
+    {
+      "key": "levin",
+      "name": "Harvey Levin",
+      "short": "Levin",
+      "slug": "harvey-levin",
+      "pillar": "Breaking news and proof",
+      "question": "Is this story true, can we prove it, and should we run it first?",
+      "dimension": "Verification and speed",
+      "color": "#E4002B"
     },
     {
       "key": "petersen",

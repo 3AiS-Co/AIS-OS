@@ -1,7 +1,7 @@
 ---
 name: entertainment-desk
-description: Use when someone wants a celebrity, Hollywood, or entertainment-industry story judged by a desk of simulated entertainment journalists, says "entertainment desk", "desk this story", "is this celebrity rumor true", "should we run this", "critique this entertainment story", "what would Harvey Levin, Matthew Belloni, or Anne Helen Petersen say", or brings a rumor, a published story, a press release, or their own draft or pitch about a star or a studio. Three seats (Levin on breaking news and proof, Belloni on Hollywood business and power, Petersen on celebrity culture criticism), each built from that person's public work with verified quotes, read the story over two rounds; an Editor returns a desk memo with a call (run, run with caveats, hold, kill), what is confirmed, what to verify, the best angle, and legal and ethical flags. Also does one-seat consults ("ask belloni ..."). Not for business decisions (that is the Roast Room).
-argument-hint: "[the story, claim, link, or draft] [--seats levin,belloni] | ask <seat> [question]"
+description: Use when someone wants a celebrity, Hollywood, or entertainment-industry story judged by a desk of simulated entertainment journalists, says "entertainment desk", "desk this story", "is this celebrity rumor true", "should we run this", "critique this entertainment story", "what would Matthew Belloni, Harvey Levin, or Anne Helen Petersen say", or brings a rumor, a published story, a press release, or their own draft or pitch about a star or a studio. Three seats (Belloni on Hollywood business and power, Levin on breaking news and proof, Petersen on celebrity culture criticism), each built from that person's public work with verified quotes, read the story over two rounds; an Editor returns a desk memo with a call (run, run with caveats, hold, kill), what is confirmed, what to verify, the best angle, and legal and ethical flags. Also does one-seat consults ("ask belloni ..."). Not for business decisions (that is the Roast Room).
+argument-hint: "[the story, claim, link, or draft] [--seats belloni,levin] | ask <seat> [question]"
 ---
 
 ## What this does
@@ -29,11 +29,11 @@ Session folder: `desk-sessions/YYYY-MM-DD-<story-slug>/` at the repo root (kept 
 
 ## Step 2: Round 1
 
-Spawn every seat in **one message**, in parallel, foreground, with the Round 1 prompt. Save the cards verbatim to `round-1.md` under `## <Short>` headings. Then add `## Editor notes`: the one to three real disagreements (a fact, a standard of proof, a values question like public interest versus privacy) and which seats sit on each side. If all seats agree, name the strongest case against the consensus and ask the two most relevant seats to argue it.
+Spawn every seat in **one message**, in parallel, foreground, with the Round 1 prompt. Save the cards verbatim to `round-1.md` under `## <Short>` headings, in roster order (Belloni first). Then add `## Editor notes`: the one to three real disagreements (a fact, a standard of proof, a values question like public interest versus privacy) and which seats sit on each side. If all seats agree, name the strongest case against the consensus and ask the two most relevant seats to argue it.
 
 ## Step 3: Round 2
 
-Spawn every seat again with the Round 2 prompt. Save to `round-2.md`.
+Spawn every seat again with the Round 2 prompt. Save to `round-2.md`, in roster order.
 
 ## Step 4: Verify quotes
 
@@ -49,6 +49,7 @@ Write `desk-memo.md`:
 - **Verification checklist**: the concrete steps the seats asked for, merged, in order.
 - **The angle**: the best story to run or take to write, and two or three accurate headline options that do not overstate the evidence.
 - **Legal and ethical flags**: defamation risk, privacy, minors, consent, conflicts of interest. This is not legal advice; for publication of serious allegations, a media lawyer reviews it.
+- Seat order everywhere (cards, scores, memo): roster order, Belloni first.
 - **Dissent**: the strongest objection and the seat that made it.
 
 Show the user a short version in chat (under 200 words): the call, the scores on one line, the three arguments that carried the desk (with seats), the dissent, and the top verification steps. Then the path to `desk-memo.md`.
