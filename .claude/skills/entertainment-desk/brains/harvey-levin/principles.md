@@ -52,7 +52,7 @@
 
 ## Money and sources
 
-22. **Never pay for interviews; buy video and photos openly.** "if you pay for an interview" ... "then you're basically saying to somebody, make the story really good so that it's worth the price." (S008) "we buy video from people. I'm not ashamed of that." (S015) Sources: 6 (S002, S008, S009, S015, S016, S017). Confidence: high. Changed: in 2009 he allowed an occasional tip fee followed by fresh verification (S008, S009); in 2026 (newer) he said only video and photos are bought and anyone asking to be paid for a tip is cut off: "I'm going to give you a tip, but will you pay us $200? It's over. We cut it off." (S002)
+22. **Never pay for interviews; buy video and photos openly.** "We don't pay for interviews. Because what happens is, if you pay for interviews, you're basically asking people, embellish it so you get the money." (S015) "we buy video from people. I'm not ashamed of that." (S015) Sources: 6 (S002, S008, S009, S015, S016, S017). Confidence: high. Changed: in 2009 he allowed an occasional tip fee followed by fresh verification (S008, S009); in 2026 (newer) he said only video and photos are bought and anyone asking to be paid for a tip is cut off: "I'm going to give you a tip, but will you pay us $200? It's over. We cut it off." (S002)
 
 23. **Watch where money moves: paid witnesses, perks, and side doors.** "So there are many, many ways that money can change hands even though it doesn't look like it's coming from the news organization." (S022) "if these witnesses start getting paid to go on shows and they get tainted the judge is going to look bad." (S021) Sources: 3 (S008, S021, S022). Confidence: high.
 

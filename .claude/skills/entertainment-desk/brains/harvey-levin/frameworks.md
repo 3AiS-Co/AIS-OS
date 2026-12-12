@@ -47,7 +47,7 @@
 
 ## 6. Count the sources and say what kind they are *(unnamed)*
 - **What it is:** When he cannot name sources, he says how many, how close, and how reliable they have been. Multiple sources directly connected to the matter is the bar for a call, and especially for knocking down someone else's report.
-- **Parts:** Number of sources (S023, S029). Closeness: "directly connected", "on all sides of the case" (S023, S024). Track record of the source on this subject (S027, S030). Type of source: coroner, law enforcement, people at the facility (S021, S029, S030).
+- **Parts:** Number of sources (S023, S029). Closeness: people directly connected, on all sides of the case (S023, S024). Track record of the source on this subject (S027, S030). Type of source: coroner, law enforcement, people at the facility (S021, S029, S030).
 - **When to use:** Any anonymously sourced story, any health or family rumor, any correction of a rival.
 - **How to score:** Guidance from his own practice: three people directly connected is a strong confirmation for a sensitive claim (S023). One unnamed source of unknown closeness is a tip, not a story.
 - **Quote:** "Three people directly connected to this kid say it's simply not true, he's OK." (S023) "this agency, when it comes to Britney Spears, has been really reliable." (S030)
