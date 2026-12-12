@@ -1,0 +1,73 @@
+# Sources: Anne Helen Petersen
+
+67 sources (67 web), 258,322 words. Video dates are upload dates. Every quote in this brain carries one of these ids.
+
+Format: id | title | url | date | words
+
+- S001 | How The 2010s Killed The Celebrity Gossip Machine | https://www.buzzfeednews.com/article/annehelenpetersen/decade-celebrity-gossip-tabloids-paparazzi-social-media | 2019-12-26 | 3418
+- S002 | The Great White Celebrity Vacuum | https://www.buzzfeednews.com/article/annehelenpetersen/the-great-white-celebrity-vacuum | 2017-06-28 | 2688
+- S003 | Jennifer Lawrence Is A Prisoner Of Her Cool Girl Image | https://www.buzzfeednews.com/article/annehelenpetersen/jennifer-lawrence-prisoner-cool-girl-image | 2018-03-07 | 3110
+- S004 | Jennifer Lawrence And The History Of Cool Girls | https://www.buzzfeed.com/annehelenpetersen/jennifer-lawrence-and-the-history-of-cool-girls | 2014-02-28 | 6002
+- S005 | Anne Hathaway Can’t Win | https://www.buzzfeed.com/annehelenpetersen/anne-hathaway-syndrome | 2015-09-24 | 1608
+- S006 | How Kerry Washington Became A Publicity Magician | https://www.buzzfeednews.com/article/annehelenpetersen/kw-the-magician | 2016-05-05 | 2865
+- S007 | How Kim Kardashian Pushed The Boundaries Of Celebrity Pregnancy | https://www.buzzfeednews.com/article/annehelenpetersen/how-kim-kardashian-pushed-the-boundaries-of-celebrity | 2017-06-15 | 7330
+- S008 | Charlize Theron Is Not Here To Make Friends | https://www.buzzfeednews.com/article/annehelenpetersen/charlize-theron-is-not-here-to-make-friends | 2017-07-29 | 5481
+- S009 | How Margot Robbie Changed Her Hollywood Destiny | https://www.buzzfeednews.com/article/annehelenpetersen/margot-robbie-birds-of-prey-harley-quinn-career-producer | 2020-02-07 | 5109
+- S010 | Jennifer Garner’s Good-Girl Image Has Become Her Business | https://www.buzzfeednews.com/article/annehelenpetersen/jennifer-garners-good-girl-image-has-become-her-business | 2017-07-14 | 2819
+- S011 | I Can’t Stop Thinking About Whatever Is Going On With Jeremy Renner | https://www.buzzfeednews.com/article/annehelenpetersen/jeremy-renner-app-trolling-career-hurt-locker-avengers | 2019-09-14 | 4035
+- S012 | The Genius Of Taylor Swift’s Girlfriend Collection | https://www.buzzfeednews.com/article/annehelenpetersen/kaylor-forever | 2015-01-07 | 2161
+- S013 | Taylor Swift And The Gray Area Of Disordered Eating | https://www.buzzfeednews.com/article/annehelenpetersen/taylor-swift-miss-americana-disordered-eating-body-image | 2020-02-08 | 2090
+- S014 | How the Weinstein Revelations Became Hollywood’s Biggest Scandal in 95 Years | https://www.buzzfeednews.com/article/annehelenpetersen/scandal-95-years-in-the-making | 2017-12-20 | 5179
+- S015 | Here’s Why So Many Women Knew The Rumors About Harvey Weinstein | https://www.buzzfeednews.com/article/annehelenpetersen/women-believe-other-women | 2017-10-09 | 1133
+- S016 | Brangelina Is Dead; Long Live Angelina | https://www.buzzfeednews.com/article/annehelenpetersen/brangelina-is-dead-long-live-angelina | 2016-09-20 | 2658
+- S017 | Jennifer Aniston And The Rage Of Middle-Aged Stardom | https://www.buzzfeednews.com/article/annehelenpetersen/jennifer-aniston-morning-show-apple-reese-witherspoon | 2019-11-08 | 3193
+- S018 | Adam Driver Really Might Be *The* Actor Of His Generation | https://www.buzzfeednews.com/article/annehelenpetersen/adam-driver-marriage-story-star-wars-girls-career | 2019-12-16 | 2672
+- S019 | The New Gwen Stefani Is A Lot Like The Old One | https://www.buzzfeednews.com/article/annehelenpetersen/gwen-stefani-no-doubt-blake-shelton-the-voice | 2018-07-17 | 7669
+- S020 | Jennifer Lawrence Is At A Turning Point | https://www.buzzfeednews.com/article/annehelenpetersen/joy-is-bad-jlaw-is-good | 2015-12-29 | 3251
+- S021 | Britney Should Get Ten Hours | https://annehelen.substack.com/p/britney-should-get-ten-hours | 2021-02-15 | 1907
+- S022 | The Parameters of Peloton Celebrity | https://annehelen.substack.com/p/the-parameters-of-peloton-celebrity | 2021-08-18 | 2870
+- S023 | Towards a Unified Theory of Peloton | https://annehelen.substack.com/p/towards-a-unified-theory-of-peloton | 2021-06-20 | 2397
+- S025 | Olivia and Harry and Angelina and Liz | https://annehelen.substack.com/p/olivia-and-harry-and-angelina-and | 2022-09-25 | 2652
+- S026 | Brad Pitt and the Stink of Sad Smut | https://annehelen.substack.com/p/brad-pitt-and-the-stink-of-sad-smut | 2022-10-23 | 2665
+- S027 | You Only Like the Beginning of Things | https://annehelen.substack.com/p/you-only-like-the-beginning-of-things | 2023-11-15 | 1619
+- S029 | The Unraveling of a Royal Fairytale | https://annehelen.substack.com/p/the-unraveling-of-a-royal-fairytale | 2024-03-13 | 2627
+- S030 | What is Anne Hathaway Trying to Tell Us? | https://annehelen.substack.com/p/what-is-anne-hathaway-trying-to-tell | 2024-05-22 | 3084
+- S031 | What Happened to People Magazine? | https://annehelen.substack.com/p/what-happened-to-people-magazine | 2024-06-19 | 3103
+- S032 | A Unified Theory of Glen Powell | https://annehelen.substack.com/p/a-unified-theory-of-glen-powell | 2024-07-31 | 2884
+- S033 | welcome the covid influencer | https://annehelen.substack.com/p/welcome-the-covid-influencer | 2020-08-30 | 1788
+- S034 | The Anti-Church of Glennon Doyle | https://annehelen.substack.com/p/the-anti-church-of-glennon-doyle | 2021-03-08 | 2729
+- S035 | I Regret to Inform You I Have Once Again Written About The Baylor Influencer Twins | https://annehelen.substack.com/p/i-regret-to-inform-you-i-have-once | 2021-04-07 | 2006
+- S036 | The Baylor Influencer Twin Sex-Positive Glow-Up | https://annehelen.substack.com/p/the-baylor-influencer-twin-sex-positive | 2022-02-06 | 2792
+- S037 | How to Become Your Own Influencer | https://annehelen.substack.com/p/how-to-become-your-own-influencer | 2021-10-27 | 2739
+- S039 | The RomCom is Dead, Long Live the RomCom | https://annehelen.substack.com/p/the-romcom-isnt-dead-not-even-close | 2022-02-24 | 4514
+- S042 | hilariously, clumsily, grossly visible | https://annehelen.substack.com/p/hilariously-clumsily-grossly-visible | 2019-10-13 | 1931
+- S043 | the lifestyle blog voter | https://annehelen.substack.com/p/the-lifestyle-blog-voter | 2020-10-01 | 1853
+- S045 | #TradWife Life as Self-Annihilation | https://annehelen.substack.com/p/tradwife-life-as-self-annihilation | 2023-09-06 | 2411
+- S046 | how millennials grew up and burned out | https://annehelen.substack.com/p/how-millennials-grew-up-and-burned | 2019-01-06 | 2189
+- S047 | How Jennifer Garner Went Full “Minivan Majority” | https://www.buzzfeednews.com/article/annehelenpetersen/jennifer-garner-minivan-majority | 2016-03-21 | 4131
+- S048 | What’s Really Behind The Ridicule Of Renée Zellweger’s Face | https://www.buzzfeednews.com/article/annehelenpetersen/whats-really-behind-the-ridicule-of-renee-zellwegers-face | 2014-10-21 | 1131
+- S049 | The Forgotten Story Of Classic Hollywood’s First Asian-American Star | https://www.buzzfeed.com/annehelenpetersen/anna-may-wong-your-new-favorite-star | 2014-09-30 | 4531
+- S050 | Here’s What Separates Casey Affleck from Nate Parker | https://www.buzzfeednews.com/article/annehelenpetersen/what-separates-casey-affleck-from-nate-parker | 2016-12-19 | 3391
+- S051 | Clark Gable Accused Of Raping Co-Star | https://www.buzzfeednews.com/article/annehelenpetersen/loretta-young | 2015-07-12 | 6078
+- S052 | How Many Times Does Nicole Kidman Have To Prove Herself? | https://www.buzzfeednews.com/article/annehelenpetersen/female-actress-good | 2017-04-02 | 6260
+- S053 | #MeToo Is Working | https://www.buzzfeednews.com/article/annehelenpetersen/metoo-backlash-kavanaugh-weinstein-woody-allen | 2018-09-17 | 1751
+- S054 | Why Teens Love YouTube’s Grace Helbig | https://www.buzzfeednews.com/article/annehelenpetersen/why-teens-love-grace-helbig | 2015-02-09 | 3122
+- S055 | 312. Unruly Women, Camouflaging Misogyny, and Controlling Our Narratives: An Interview with Anne Helen Petersen - Smart Bitches, Trashy Books | https://smartbitchestrashybooks.com/podcast/312-unruly-women-camouflaging-misogyny-and-controlling-our-narratives-an-interview-with-anne-helen-petersen | undated | 11845
+- S056 | Transgressive and Unruly Women: Talking with Anne Helen Petersen - The Rumpus | https://therumpus.net/2017/09/06/the-rumpus-interview-with-anne-helen-petersen | 2017-09-06 | 3531
+- S057 | Anne Helen Petersen interprets celebrity - | https://dumbofeather.com/conversations/anne-helen-petersen-interprets-celebrity | 2017-05-23 | 7111
+- S059 | Ten Long Years of Trying to Make Armie Hammer Happen | https://www.buzzfeednews.com/article/annehelenpetersen/ten-long-years-of-trying-to-make-armie-hammer-happen | 2017-11-26 | 6064
+- S060 | Donald Trump Is The President Of Gossip | https://www.buzzfeednews.com/article/annehelenpetersen/donald-trump-is-the-president-of-gossip | 2017-06-30 | 1587
+- S061 | Nate Parker’s Alleged Rape And The Limits of Hollywood Damage Control | https://www.buzzfeednews.com/article/annehelenpetersen/nate-parkers-alleged-rape-and-the-limits-of-hollywood-damage | 2016-08-18 | 4521
+- S062 | How Rona Barrett Became The Gossip Industry’s Forgotten Trailblazer | https://www.buzzfeed.com/annehelenpetersen/all-the-dirt-on-rona-barrett-the-forgotten-gossip-girl | 2016-05-15 | 5929
+- S063 | The Unbearable Sadness Of Ben Affleck | https://www.buzzfeednews.com/article/annehelenpetersen/shame-of-sadfleck | 2016-03-28 | 4954
+- S064 | Kate Hudson Was Destined For Hollywood Greatness. Then She Pivoted To Leggings. | https://www.buzzfeednews.com/article/annehelenpetersen/kate-hudson-fabletics-athleisure-wellness-happyxnature | 2019-05-25 | 6111
+- S065 | It’s Time To Stop Apologizing For Tina Fey | https://www.buzzfeednews.com/article/annehelenpetersen/the-dangerous-privilege-of-tina-fey | 2016-03-04 | 1629
+- S066 | The Down And Dirty History Of TMZ | https://www.buzzfeed.com/annehelenpetersen/the-down-and-dirty-history-of-tmz | 2014-07-25 | 8282
+- S067 | The National Enquirer Just Bought Us Weekly: Here’s Why That Matters. | https://www.buzzfeed.com/annehelenpetersen/the-national-enquirer-just-bought-us-weekly-heres-why-that | 2017-04-30 | 6888
+- S068 | One Hundred Years Of Men Taking Off Their Shirts | https://www.buzzfeednews.com/article/annehelenpetersen/take-off-your-shirt | 2016-11-22 | 9232
+- S069 | Don’t Cry For Ivanka: Fear Her | https://www.buzzfeednews.com/article/annehelenpetersen/fear-ivanka | 2016-11-08 | 3609
+- S070 | Inside Enya’s Irish Kingdom | https://www.buzzfeed.com/annehelenpetersen/the-keys-to-enyas-kingdom | 2015-11-22 | 5901
+- S071 | How Macklemore Laid Down His White Burden | https://www.buzzfeednews.com/article/annehelenpetersen/how-macklemore-laid-down-his-white-burden | 2017-10-04 | 2698
+- S072 | The New Channing Tatum Heist Movie Is More Political Than You Think | https://www.buzzfeednews.com/article/annehelenpetersen/channing-tatum-always-surprising-me | 2017-08-20 | 2115
+- S073 | Leaving Academia For BuzzFeed: Six Months Later | https://www.buzzfeednews.com/article/annehelenpetersen/leaving-academia-for-buzzfeed | 2014-12-03 | 2652
+- S074 | How Millennials Became The Burnout Generation | https://www.buzzfeednews.com/article/annehelenpetersen/millennials-burnout-generation-debt-work | 2019-01-05 | 8037
