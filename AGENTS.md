@@ -18,6 +18,7 @@ Read `references/3ms-framework.md` once. It's how {{Your Name}} thinks about AI 
 - `/link`: Link a project, file, folder, or source into the right operating-manual route or index.
 - `/3d-brain`: Choose a brain name and categories, then build a local 3D knowledge globe with Cinema and interactive growth replay. Uses selected local files and the bundled app template.
 - `/level-up` — Weekly 3Ms interview. Find one automation, scope it, ship it. One per week.
+- `/entertainment-desk`: Desk a celebrity or Hollywood story with three seats built from public work (Belloni on business and power, Levin on proof, Petersen on culture). Returns a desk memo with a call, what to verify, the best angle, and legal flags. Also one-seat consults ("ask belloni ..."). Claude Code only for now: the seats live in `.claude/agents/`.
 
 ## Where things live
 

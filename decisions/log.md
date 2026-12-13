@@ -45,3 +45,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Decision:** Adapt Herk-2's grill-me skill for the student kit and ship matching Claude/Codex packages. Save every answer to brainstorms/, preserve resumable Q&A history, and update canonical context only with confirmed facts during requested context-building sessions.
 
 **Why:** Onboarding is an initial snapshot. Ongoing interviews capture changing priorities, decisions, and preferences while keeping tentative ideas distinct from current business facts.
+
+## 2026-12-13 - Entertainment Desk as a separate council
+
+**Decision:** Add `/entertainment-desk` as its own council, separate from Roast Room, to judge celebrity and Hollywood stories. Three seats built with the Roast Room brain pipeline from public work: Matthew Belloni (business and power, first in roster and UI), Harvey Levin (proof and breaking news), Anne Helen Petersen (celebrity culture criticism). Every quote is verbatim with a source id and passed check_quotes (389, 346, 290 verified, 0 errors).
+
+**Why:** Roast Room judges business decisions. Entertainment stories need different questions: is it true, who holds the power, what story is being sold. The three seats cover proof, industry and culture without overlap. Belloni goes first because the business and power read frames the other two.
+
+**Alternatives considered:** Adding the three as seats inside Roast Room (mixes business and media judgment). A UI/UX design seat (Nielsen or Norman), which is a different need.
+
+**Known limits:** Levin's corpus is thin for 2010 to 2026 (YouTube blocked transcripts). Belloni's podcast text is machine transcribed. Claude Code only; no Codex mirror yet. Raw sources in `build/` are not in git.
+
+**Owner:** Frankie.

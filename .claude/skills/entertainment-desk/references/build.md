@@ -1,0 +1,11 @@
+# How a desk seat is built
+
+The same pipeline as the Roast Room's `/newroaster` (Nate Herk / AI Automation Society), adapted to entertainment journalists. Build folder: `build/<slug>/` at the repo root (git ignores it; the corpus never ships, only the brain).
+
+1. **Seat.** Pick the pillar and the one question the seat owns, so it argues with the other seats instead of repeating them. Add the seat to `roster.json` (key, name, short, slug, pillar, question, dimension, color).
+2. **Find sources.** 30 to 50 public sources, 250k+ words, where the person is the author or the main speaker: their bylined articles and newsletters (free pages only), long podcast episodes they host or guest on, talks, long interviews. A spread of years, with recent material. Skip clips under about 10 minutes, pieces that only quote them, and unsigned staff copy. Write the URLs to `build/<slug>/urls.txt`.
+3. **Fetch.** `node .claude/skills/entertainment-desk/scripts/fetch.mjs build/<slug> --list build/<slug>/urls.txt`. Each source becomes `build/<slug>/corpus/S0xx-*.md`, logged in `sources.json`. Open a few to confirm they are clean and really this person. Write `build/<slug>/notes-sources.md` on multi-speaker sources (auto-captions have no speaker labels).
+4. **Extract.** Batches of about 50,000 words; one `general-purpose` sonnet agent per batch, in parallel, with `references/extract-prompt.md`. Each writes `build/<slug>/notes/batch-NN.md`. Then `node .claude/skills/entertainment-desk/scripts/check_quotes.mjs build/<slug> build/<slug>/notes` and fix what it reports.
+5. **Write the brain.** `node .claude/skills/entertainment-desk/scripts/fetch.mjs build/<slug> --sources-md .claude/skills/entertainment-desk/brains/<slug>/sources.md --name "Full Name"`. Three writer agents in parallel with `references/writer-prompt.md` (A: frameworks, principles, books; B: positions, stories; C: voice). Then write `_hot.md` from the finished files, per `references/brain-spec.md`. Run `check_quotes.mjs` on the brain folder until it passes.
+6. **Agent.** `.claude/agents/desk-<key>.md` from `references/agent-template.md`.
+7. **Test.** One consult on a sample story; check the voice, the citations, and that it adds no facts about real people.

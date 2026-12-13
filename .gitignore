@@ -7,3 +7,7 @@ node_modules/
 .claude/settings.local.json
 audits/
 brainstorms/
+
+# Entertainment Desk raw sources (transcripts, essays, notes) stay local; only the brains ship
+build/
+desk-sessions/
